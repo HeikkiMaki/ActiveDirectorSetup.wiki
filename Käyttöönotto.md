@@ -63,6 +63,9 @@ Koska toimialueen ja metsän verkkotyyppi on `intra`, sitä ei löydy internetin
 
 ![Databasefolder](https://github.com/user-attachments/assets/ab151f1f-5592-4963-841b-8b962586cf1f)
 
+Tehdyt asetukset kannata tallentaa, jolloin uudelleenasennus voidaan suorittaa PowerShell-skirpin avulla:
+
 ![Deploymenscript](https://github.com/user-attachments/assets/b2a0f907-01be-4284-8b07-c38f9ff2f0bb)
+
 
 
