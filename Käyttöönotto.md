@@ -28,3 +28,7 @@ Kun rooli on valittu, ohjelma avaa automaattisesti ikkunan, jossa on listattu AD
 Kun rooli ja siihen liityvä ominaisuudet on valitty on mahdollista tallentaa tehdyt valinnat tulevaisuuden automaattiasennuksia varten.
 
 Palvelin voidaan käynnistää automaatisesti uudelleen roolin lisäyksien jälkeen. Tehdyt asetukset saadaan tallennttua XML-muodossa.
+
+# Hakemistopalvelun asetukset
+Roolin lisäyksen jälkeen käynnistetään palvelun konfigurointi-ohjelma.
+
