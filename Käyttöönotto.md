@@ -6,3 +6,8 @@ Hakemistopalvelimella pitää olla kiinteä IP-osoite, eikä sen nimeä voi muut
 ![Server Manager sovelluksen ikkuna](https://github.com/HeikkiMaki/ActiveDirectorSetup/blob/main/docs/pictures/ServerManager.png)
 
 _Server Manager -ohjelmalla tehdää käyttöönotto valmistelu ja varsinainen ActiveDirectory-roolin lisäys_
+
+Ensimmäisessä vaiheesa vaihdetan tietokoneen nimi ja IP-osoite
+
+![Computer Settings](https://github.com/HeikkiMaki/ActiveDirectorSetup/blob/main/docs/pictures/ComputerSettings.png)
+
