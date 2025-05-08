@@ -55,7 +55,8 @@ Kun luodaan ensimmäinen hakemistopalvelin, samalla asennetaan DNS-palvelin ja k
 
 _Asetuksissa määritellän kuinka vanhoja Windows Server -versioita voi käyttää metsässä tai toimialueessa (1), asennetaanko DNS-palvelin (2) ja mikä on hakemistpalvelimen tietojen palautussalasana (3). Termi RODC viitta palvelimeen, jossa on tarvittavat tiedot, mutta jonka tietoja ei voi suoraan päivittää, vaan se saa tietonsa toiselta palvelimelta._
 
-Koska toimialueen ja metsän verkkotyyppi on `intra`, sitä ei löydy internetin DNS-hierarkiasta. Tästä syystä saadaan varoitus siitä ettei ns. DNS-delegointia voida tehdä. Jos tyyppi olisi esim. `com` delegoinnissa kerrottaisiin com-päätteisestä vastaavlla internetin DNS-palvelimelle, mistä IP-osoite tämä organisaation DNS-palvelimet löytyvät. 
+Koska toimialueen ja metsän verkkotyyppi on `intra`, sitä ei löydy internetin DNS-hierarkiasta. Tästä syystä saadaan varoitus siitä ettei ns. DNS-delegointia voida tehdä. Jos tyyppi olisi esim. `com` delegoinnissa kerrottaisiin com-päätteisestä vastaavlla internetin DNS-palvelimelle, mistä IP-osoite tämä organisaation DNS-palvelimet löytyvät. Verkkotyypit `intra` ja `local` on erityisesti tarkoitettu verkoille, joiden koneiden ei haluta missään tilanteessa näkyvän internetissä.
 
 ![Delegationwarning](https://github.com/user-attachments/assets/3f25d2e7-db6f-459d-9aa1-d72a3cf98b2a)
+
 
