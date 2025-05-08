@@ -2,3 +2,5 @@
 
 ## Valmistelut ennen käyttöönottoa
 Hakemistopalvelimella pitää olla kiinteä IP-osoite, eikä sen nimeä voi muuttaa enää hakemistopalvelun käyttöönoton jälkeen. Kun käyttöjärjestelmä on asennettu, **Server Manager**-ohjelmalla määritellään palvelimen nimi, IP-asetukset, aikavyöhyke ja tarvittaessa otetaan IE Enhacced Configuration -asetus pois käytöstä pääkäyttäjältä.
+
+![Server Manager sovelluksen ikkuna](https://github.com/HeikkiMaki/ActiveDirectorSetup/blob/main/docs/pictures/ServerManager.png)
