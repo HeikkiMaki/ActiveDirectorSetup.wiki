@@ -47,3 +47,10 @@ Kun luodaan kokonaisuudessa uusi järjestelmä luodaan **hakemistopuidenmetsä (
 ![vmconnect_cjqivXLM37](https://github.com/user-attachments/assets/a09eae2d-602a-4c0b-96bb-4eef4ad0cc4d)
 
 _Kuvassa luodaan uusi metsä ja samalla toimialue `firma.intra`. Toimialuepääte `intra` on tarkoitettu ainoastaan organisaation sisäiseen liikenteeseen._
+
+Kun luodaan ensimmäinen hakemistopalvelin, samalla asennetaan DNS-palvelin ja koneesta tulee metsä hallitseva hakemistopalvelin **Global Catalog Server**.
+
+ 
+![forestsettings](https://github.com/user-attachments/assets/83afe3d4-0b9f-4f8e-a168-66acd161e87c)
+
+_Asetuksissa määritellän kuinka vanhoja Windows Server -versioita voi käyttää metsässä tai toimialueessa (1), asennetaanko DNS-palvelin (2) ja mikä on hakemistpalvelimen tietojen palautussalasana (3). Termi RODC viitta palvelimeen, jossa on tarvittavat tiedot, mutta jonka tietoja ei voi suoraan päivittää, vaan se saa tietonsa toiselta palvelimelta._
