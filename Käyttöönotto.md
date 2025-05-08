@@ -12,5 +12,5 @@ Ensimmäisessä vaiheesa vaihdetan tietokoneen nimi ja IP-osoite
 ![Computer Settings](https://github.com/HeikkiMaki/ActiveDirectorSetup/blob/main/docs/pictures/ComputerSettings.png)
 
 _Tietokoneen nimi (1) ja IP-osoite (2) sekä aikavyöhyke (3) on muutettava ennen AD-roolin lisäystä.
-Tarvitaessa muutetaan sallituja selainsivujen asetuksia (4) ja etäkäyttöasetukset (5)_
+Tarvitaessa muutetaan sallituja selainsivujen asetuksia (4) ja etäkäyttöasetukset (5)._
 
