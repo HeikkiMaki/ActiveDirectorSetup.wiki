@@ -60,3 +60,9 @@ Koska toimialueen ja metsän verkkotyyppi on `intra`, sitä ei löydy internetin
 ![Delegationwarning](https://github.com/user-attachments/assets/3f25d2e7-db6f-459d-9aa1-d72a3cf98b2a)
 
 
+
+![Databasefolder](https://github.com/user-attachments/assets/ab151f1f-5592-4963-841b-8b962586cf1f)
+
+![Deploymenscript](https://github.com/user-attachments/assets/b2a0f907-01be-4284-8b07-c38f9ff2f0bb)
+
+
