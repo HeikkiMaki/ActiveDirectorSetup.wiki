@@ -40,4 +40,4 @@ Konfigurointiohjelma tarjoaa mahdollisuuden kokonaan uuden AD-järjestelmän luo
 
 ![vmconnect_YfwRQ9BQe0](https://github.com/user-attachments/assets/8d62825d-497d-4606-a850-dbb8f8331f37)
 
-_Ensin valitaan ollaanko lisäämässä palvelinta olemassa olevaan järjestelmään vai luodaanko uusi järjestelmä (forest) (1). Jos täydennetään olemassa olevaa järjestlemää annetaan toimialueen metsän nimi sekä käyttäjätunnus, jolla on oikeudet lisäämiseen._
+_Ensin valitaan ollaanko lisäämässä palvelinta olemassa olevaan järjestelmään vai luodaanko uusi järjestelmä (forest) (1). Jos täydennetään olemassa olevaa järjestlemää annetaan toimialueen metsän nimi sekä käyttäjätunnus, jolla on oikeudet lisäämiseen (3)._
