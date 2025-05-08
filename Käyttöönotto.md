@@ -42,5 +42,7 @@ Konfigurointiohjelma tarjoaa mahdollisuuden kokonaan uuden AD-järjestelmän luo
 
 _Ensin valitaan ollaanko lisäämässä palvelinta olemassa olevaan järjestelmään vai luodaanko uusi järjestelmä (forest) (1). Jos täydennetään olemassa olevaa järjestlemää annetaan toimialueen metsän nimi sekä käyttäjätunnus, jolla on oikeudet lisäämiseen (3)._
 
+Kun luodaan kokonaisuudessa uusi järjestelmä luodaan **hakemistopuidenmetsä (forest)**. Hakemistopuut koostuvat **toimialueista (domain)**. Suurella yrityksellä saattaa olla useita toimialueita. Esim firma.com on metsä, jossa on toimialueena emea.firma.com, apac.firma.com ja latam.firma.com
+
 ![vmconnect_cjqivXLM37](https://github.com/user-attachments/assets/a09eae2d-602a-4c0b-96bb-4eef4ad0cc4d)
 
