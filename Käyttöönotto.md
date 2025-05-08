@@ -32,3 +32,12 @@ Palvelin voidaan käynnistää automaatisesti uudelleen roolin lisäyksien jälk
 # Hakemistopalvelun asetukset
 Roolin lisäyksen jälkeen käynnistetään palvelun konfigurointi-ohjelma.
 
+![vmconnect_30iNUkaJDg](https://github.com/user-attachments/assets/86123ef1-ea83-47b3-8496-2998fae7ea36)
+
+_Ohjelman voi käynnistää roolien lisäys -dialogista tai jos se on suljettu ilmoutuksista._
+
+Konfigurointiohjelma tarjoaa mahdollisuuden kokonaan uuden AD-järjestelmän luomiseen ta uuden hakemistopalvelimen lisäämiseen olemassa olevaan järjestelmään.
+
+![vmconnect_YfwRQ9BQe0](https://github.com/user-attachments/assets/8d62825d-497d-4606-a850-dbb8f8331f37)
+
+_Ensin valitaan ollaanko lisäämässä palvelinta olemassa olevaan järjestelmään vai luodaanko uusi järjestelmä (forest) (1). Jos täydennetään olemassa olevaa järjestlemää annetaan toimialueen metsän nimi sekä käyttäjätunnus, jolla on oikeudet lisäämiseen._
